@@ -1,0 +1,1 @@
+*{box-sizing:border-box}html,body,#root{min-height:100%}body{margin:0;font-family:Inter,system-ui,sans-serif;background:radial-gradient(circle at top left,#3b82f6,#111827 45%);color:#f8fafc}button{font:inherit}#__next,#root{min-height:100vh}
