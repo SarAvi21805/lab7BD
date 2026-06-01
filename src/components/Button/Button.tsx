@@ -9,7 +9,10 @@ interface Props {
 }
 
 export const Button = ({ label, onClick, color, style }: Props) => (
-  <button style={{ ...btnStyle, backgroundColor: color, ...style }} onClick={onClick}>
+  <button
+    style={{ ...btnStyle, ...(color && { backgroundColor: color }), ...style }}
+    onClick={onClick}
+  >
     {label}
   </button>
 )
